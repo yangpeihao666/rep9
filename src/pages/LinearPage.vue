@@ -114,7 +114,6 @@ const qa = [
 </script>
 
 <template>
-  <h1>线性结构</h1>
   <p class="page-sub">数组、链表、栈、队列、哈希表——一切数据结构的砖块。每个子页签都是可单步的动画。</p>
 
   <div class="tabs">
